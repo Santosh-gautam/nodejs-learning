@@ -1,0 +1,10 @@
+{
+  "name": "bilingual-nodejs-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The World's #1 Free, Open Source, Bilingual Node.js Learning Platform",
+  "private": true,
+  "scripts": {
+    "verify": "node scripts/verify_topic.js"
+  }
+}
